@@ -50,7 +50,7 @@ jobs:
       # back to global node_modules, so we install them here too.
       - name: Install graphql-code-generator
         run: |
-          npm install -g @graphql-codegen/cli@5.0.4 graphql@16.9.0 @graphql-codegen/typescript@4 @graphql-codegen/typescript-operations@4
+          npm install -g --ignore-scripts @graphql-codegen/cli@5.0.4 graphql@16.9.0 @graphql-codegen/typescript@4.1.6 @graphql-codegen/typescript-operations@4.6.1
           graphql-codegen --help | head -5
 
       - name: Install supported .NET SDKs
